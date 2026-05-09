@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tugas1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>TUGAS1</h1>
+            <div class="info-card">
+                <p><strong>Nama:</strong> Michael Amazone</p>
+                <p><strong>NIM:</strong> 049004287</p>
+            </div>
+        </header>
+
+        <details class="code-details">
+            <summary>full console</summary>
+            <div class="code-container">
+                <pre><code>let nim: string = "049004287";
+let tinggi: number = parseInt(nim[nim.length - 1]);
+console.log("=== SOAL 1 ===");
+for (let i = 1; i <= tinggi; i++) {
+
+    let baris: string = "";
+
+    for (let j = 1; j <= i; j++) {
+        baris += j + " ";
+    }
+
+    console.log(baris);
+}
+console.log("\n=== SOAL 2 ===");
+let start: number = parseInt(nim.slice(-2));
+let beda: number = parseInt(nim[nim.length - 3]) + 1;
+let hasil: number[] = [];
+for (let i = 0; i < 10; i++) {
+    hasil.push(start + (i * beda));
+}
+console.log(hasil.join(", "));
+
+console.log("\n=== SOAL 3 ===");
+let batas: number = parseInt(nim.slice(-2)) + 10;
+for (let i = 2; i <= batas; i++) {
+
+    let prima: boolean = true;
+
+    for (let j = 2; j < i; j++) {
+
+        if (i % j === 0) {
+            prima = false;
+            break;
+        }
+    }
+
+    if (prima) {
+        console.log(i);
+    }
+}</code></pre>
+            </div>
+        </details>
+
+        <main class="content">
+            <ol class="soal-list">
+                <li>
+                    1 Buatlah Pola Segitiga dari NIM, Ambil digit terakhir NIM Anda sebagai tinggi segitiga. Contoh: NIM 230411013  (digit terakhir = 3,  tinggi segitiga = 3). Buat program TypeScript untuk mencetak segitiga angka dengan pola berikut:
+                    <div class="image-container">
+                        <img src="soal1.png" alt="">
+                    </div>
+                </li>
+                <li>
+                    Buatlah Deret Aritmatika dengan NIM. Ambil 2 digit terakhir NIM, jadikan angka awal deret. Ambil digit ke-3 dari belakang, jadikan beda (step). Buat program TypeScript untuk mencetak 10 angka pertama dari deret aritmatika tersebut.
+                    
+                    Contoh: NIM 230411013, 2 digit terakhir = 13,  berarti start dari 13.  digit ke-3 dari belakang + 1 (0 + 1), sehingg beda nya = 1 step.
+                    
+                    Output:13, 14, 15, 16, 17, 18, 19, 20, 21, 22
+                    <div class="image-container">
+                        <img src="soal2.png" alt="">
+                    </div>
+                </li>
+                <li>
+                    3.Buatlah Bilangan Prima dari NIM. Ambil 2 digit terakhir NIM dan tambahkan 10, jadikan batas akhir pencarian bilangan prima. Buat program TypeScript untuk menampilkan semua bilangan prima dari 1 sampai batas tersebut.
+                    
+                    Contoh: NIM 230411013, 2 digit terakhir  yaitu 13 ditambah 10, sehingga menjadi 23 (batas akhir)
+                    
+                    Output: 2, 3, 5, 7, 11, 13, 17, 19, 23
+                    <div class="image-container">
+                        <img src="soal3.png" alt="">
+                    </div>
+                </li>
+            </ol>
+        </main>
+
+        <footer class="video-section">
+            <h2>video nya dibawahh</h2>
+            <div class="video-container">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/Gk4i68KtnsI?si=YiPmAS5wJoIchqCX" 
+                        title="YouTube video player" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        referrerpolicy="strict-origin-when-cross-origin" 
+                        allowfullscreen>
+                </iframe>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
